@@ -31,7 +31,7 @@ def ping(host):
         cmd, capture_output=True, encoding=encoding
     )
 
-    print(result.stdout)
+    click.echo(result.stdout)
 
     return result.returncode == 0
 
